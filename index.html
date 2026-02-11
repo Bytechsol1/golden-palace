@@ -1,0 +1,87 @@
+
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Golden Palace | Authentic Wasilla Chinese Cuisine</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Baskervville:ital@0;1&family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <style>
+      :root {
+        --vermillion: #D94126;
+        --jade: #004D40;
+        --silk: #FAF9F6;
+        --ochre: #DAA520;
+        --ink: #1A1A1A;
+      }
+      body {
+        font-family: 'Outfit', sans-serif;
+        background-color: var(--silk);
+        color: var(--ink);
+      }
+      .font-serif {
+        font-family: 'Baskervville', serif;
+      }
+      .bg-vermillion { background-color: var(--vermillion); }
+      .text-vermillion { color: var(--vermillion); }
+      .bg-jade { background-color: var(--jade); }
+      .text-jade { color: var(--jade); }
+      .text-ochre { color: var(--ochre); }
+      
+      .lantern-glow:hover {
+        box-shadow: 0 0 30px rgba(217, 65, 38, 0.15);
+        transform: translateY(-4px);
+      }
+      
+      .paper-texture {
+        background-image: url("https://www.transparenttextures.com/patterns/natural-paper.png");
+      }
+
+      @keyframes fade-in-up {
+        from { opacity: 0; transform: translateY(20px); }
+        to { opacity: 1; transform: translateY(0); }
+      }
+      .animate-up {
+        animation: fade-in-up 0.8s ease-out forwards;
+      }
+    </style>
+    <script type="importmap">
+    {
+      "imports": {
+        "react/": "https://esm.sh/react@^19.2.4/",
+        "react": "https://esm.sh/react@^19.2.4",
+        "react-dom/": "https://esm.sh/react-dom@^19.2.4/",
+        "@google/genai": "https://esm.sh/@google/genai@^1.39.0",
+        "lucide-react": "https://esm.sh/lucide-react@^0.563.0"
+      }
+    }
+    </script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              vermillion: '#D94126',
+              jade: '#004D40',
+              silk: '#FAF9F6',
+              ochre: '#DAA520',
+              ink: '#1A1A1A',
+              crimson: '#D94126',
+              gold: '#DAA520',
+              charcoal: '#1A1A1A',
+            },
+            fontFamily: {
+              serif: ['Baskervville', 'serif'],
+              sans: ['Outfit', 'sans-serif'],
+            }
+          }
+        }
+      }
+    </script>
+</head>
+  <body class="overflow-x-hidden antialiased">
+    <div id="root"></div>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>

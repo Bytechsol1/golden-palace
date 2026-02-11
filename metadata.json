@@ -1,0 +1,8 @@
+
+{
+  "name": "Golden Palace - Wasilla",
+  "description": "Wasilla's premier destination for traditional Chinese flavors. Home of the famous $1 spring rolls and artisanal soups.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
